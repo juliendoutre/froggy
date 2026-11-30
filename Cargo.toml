@@ -20,7 +20,7 @@ bevy = "0.14.2"
 
 [build-dependencies]
 wasm-bindgen-cli = "0.2.122"
-wasm-opt = "0.116.1"
+wasm-opt = "0.133.0"
 
 # Enable a small amount of optimization in debug mode
 [profile.dev]
